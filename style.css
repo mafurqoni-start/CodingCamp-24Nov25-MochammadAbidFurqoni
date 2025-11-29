@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background: #0f0f0f;
+    color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 50px 0;
+}
+
+.container {
+    background: #1a1a1a;
+    padding: 30px;
+    width: 90%;
+    max-width: 600px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-section input,
+.input-section button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+}
+
+#todo-input, #date-input {
+    flex: 1;
+    background: #2a2a2a;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+#add-btn {
+    padding: 0 15px;
+    background: #fff;
+    color: #000;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.top-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+select, button {
+    background: #2a2a2a;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#delete-all {
+    background: #3a3a3a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+thead {
+    background: #2a2a2a;
+}
+
+thead th {
+    padding: 10px;
+    border-bottom: 1px solid #444;
+}
+
+tbody tr {
+    border-bottom: 1px solid #333;
+}
+
+tbody td {
+    padding: 12px 10px;
+}
+
+.status {
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.done {
+    background: #4caf50;
+}
+
+.not {
+    background: #777;
+}
+
+.action-btn {
+    background: #444;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.empty td {
+    text-align: center;
+    padding: 18px;
+    color: #777;
+}
